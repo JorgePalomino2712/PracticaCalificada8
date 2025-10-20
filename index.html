@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./main.js" defer></script>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class="h-screen bg-gray-300 min-h-screen text-gray-800">
+    <div class="max-w-6xl mx-auto py-10 space-y-10">
+      <h1 class="text-3xl font-bold text-center text-green-700">Práctica Calificada 8</h1>
+
+      <!-- Ejercicio 1: Tarjetas de Usuarios -->
+      <section>
+        <h2 class="text-2xl font-semibold text-green-600 mb-3">Ejercicio 1 — Tarjetas de Usuarios</h2>
+        <div id="usuarios-container" class="grid md:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- Ejercicio 2: Tabla de Productos -->
+      <section>
+        <h2 class="text-2xl font-semibold text-green-600 mb-3">Ejercicio 2 — Tabla de Productos</h2>
+        <table class="w-full border text-center bg-white rounded-xl shadow">
+          <thead class="bg-sky-700">
+            <tr>
+              <th class="p-2">Nombre</th>
+              <th>Precio</th>
+              <th>Stock</th>
+              <th>Más</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-productos"></tbody>
+        </table>
+      </section>
+
+      <!-- Ejercicio 3: Lista de Tareas -->
+      <section>
+        <h2 class="text-2xl font-semibold text-green-600 mb-3">Ejercicio 3 — Lista de Tareas</h2>
+        <ul id="lista-tareas" class="space-y-3"></ul>
+      </section>
+
+      <!-- Ejercicio 4: Tabla de Estudiantes -->
+      <section>
+        <h2 class="text-2xl font-semibold text-green-600 mb-3">Ejercicio 4 — Tabla de Estudiantes</h2>
+        <table class="w-full border text-center bg-white rounded-xl shadow">
+          <thead class="bg-sky-700">
+            <tr>
+              <th class="p-2">Nombre</th>
+              <th>Edad</th>
+              <th>Promedio</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-estudiantes"></tbody>
+        </table>
+      </section>
+
+      <!-- Ejercicio 5: Configuración de App -->
+      <section>
+        <h2 class="text-2xl font-semibold text-green-600 mb-3">Ejercicio 5 — Configuración de App</h2>
+        <div id="config-container" class="bg-white p-4 rounded-xl shadow"></div>
+
+        <div class="border-t border-gray-300  pt-4">
+        <h2 class="font-semibold mb-2">Editar Configuración</h2>
+        <form id="form-config" class="space-y-2">
+          <input id="titulo" type="text" placeholder="Nuevo título"
+            class="w-full p-2 rounded-lg border  bg-gray-100  focus:outline-none" />
+          <input id="version" type="text" placeholder="Nueva versión"
+            class="w-full p-2 rounded-lg border  bg-gray-100  focus:outline-none" />
+          <input id="autor" type="text" placeholder="Autor"
+            class="w-full p-2 rounded-lg border  bg-gray-100  focus:outline-none" />
+          <input id="pais" type="text" placeholder="Pais"
+            class="w-full p-2 rounded-lg border  bg-gray-100  focus:outline-none" />
+          <button type="submit"
+            class="w-full bg-green-600 hover:bg-green-500 text-white font-semibold py-2 rounded-lg transition">
+             Actualizar Configuración
+          </button>
+        </form>
+      </div>
+      </section>
+    </div>
+</body>
+</html>
